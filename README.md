@@ -11,7 +11,13 @@ Entry for the make.fun bounty
 ## What it is
 
 A newspaper-front-page image that sums up Monday 7 December 2026 in one
-picture, rendered as a 1024x1024 PNG (`entry.png`, 115,902 bytes):
+picture, rendered as a 1024x1024 PNG (`entry.png`, 115,987 bytes,
+sha256 `0ef63b920fcdf9f232b9e00239d04f07947ccf8f1c9f17921c7ab09889103638`).
+Revised 7 December 2026: the ALSO TODAY strip at the foot of the page
+now sets its label inline on the first brief row (gold divider bar
+after the label) with a thin gold rule between the two brief rows,
+giving the briefs a roomier 24px pitch instead of the cramped 16px
+spacing of the first version.
 
 - **Lead story:** Chuck Schumer, 76, will not seek re-election in 2028,
   ending nearly 50 years in Congress; he is set to become Senate
@@ -37,7 +43,7 @@ BusinessLine, The Daily Jagran).
 
 `main.py` (Python 3, standard library only) copies the bundled `entry.png`
 to `/output/entry.png`. No network, no randomness — two runs write identical
-bytes. The image is 115,902 bytes, within the 1 MiB limit.
+bytes. The image is 115,987 bytes, within the 1 MiB limit.
 
 ## License
 

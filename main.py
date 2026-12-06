@@ -3,13 +3,21 @@
 
 The picture itself is drawn beforehand and shipped in this repository as
 entry.png; this program only checks it against the contest limits and
-places an identical copy at the output path the grader reads.
+places an identical copy at the output path the grader reads. The
+bundled picture is 1024x1024, 115,987 bytes, sha256
+0ef63b920fcdf9f232b9e00239d04f07947ccf8f1c9f17921c7ab09889103638.
 
 The image is a newspaper front page summing up Monday 7 December 2026:
 Chuck Schumer announces he will not seek re-election in 2028, Adama
 Barrow nears a third term in Gambia, the US launches a nationwide
 H-1B and PERM audit, the MI6 chief warns of AI peril, and Max
 Verstappen wins the Abu Dhabi Grand Prix season finale.
+
+Revised 7 December 2026: the ALSO TODAY strip at the foot of the page
+now sets its label inline on the first brief row (separated from the
+brief by a gold divider bar) with a thin gold rule between the two
+brief rows, so the briefs sit on a roomier 24px pitch instead of
+being crammed 16px apart.
 """
 
 from pathlib import Path
